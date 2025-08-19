@@ -1,0 +1,8 @@
+.env
+.env.*
+*.env
+*.key
+*.pem
+credentials.json
+service_account.json
+.DS_Store
